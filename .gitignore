@@ -1,0 +1,16 @@
+# Logs
+*.log
+logs/
+
+# Datos locales
+data/
+mongodb-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
